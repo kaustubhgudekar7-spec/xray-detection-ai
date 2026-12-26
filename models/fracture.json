@@ -1,0 +1,19 @@
+{
+  "threshold": 0.04677259922027588,
+  "test_images": 458,
+  "accuracy": 0.8755458515283843,
+  "balanced_accuracy": 0.8840049191983244,
+  "sensitivity": 0.9808612440191388,
+  "specificity": 0.7871485943775101,
+  "roc_auc": 0.9336772929036721,
+  "confusion_matrix": [
+    [
+      196,
+      53
+    ],
+    [
+      4,
+      205
+    ]
+  ]
+}
